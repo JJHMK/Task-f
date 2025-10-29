@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weekly Timetable</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Weekly Timetable</h1>
+
+  <div class="top-section">
+    <div class="info card">
+      <h3>Information</h3>
+      <p>Jasper Myllymäki</p>
+      <p>NTIS23K</p>
+    </div>
+
+    <div class="add-course card">
+      <h3>Add Course</h3>
+      <label>Course name<br>
+        <input type="text" id="courseName" placeholder="e.g., Web Development Basics">
+      </label>
+
+      <div class="days">
+        <p>Days (yes = ✅, no = ❌)</p>
+        <label><input type="checkbox" id="mon"> Mon</label>
+        <label><input type="checkbox" id="tue"> Tue</label>
+        <label><input type="checkbox" id="wed"> Wed</label>
+        <label><input type="checkbox" id="thu"> Thu</label>
+        <label><input type="checkbox" id="fri"> Fri</label>
+      </div>
+
+      <div class="buttons">
+        <button id="addRow">Add row</button>
+        <button id="clear" class="white-btn">Clear</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="table-box card">
+    <table id="timetable">
+      <thead>
+        <tr>
+          <th>Course</th>
+          <th>Mon</th>
+          <th>Tue</th>
+          <th>Wed</th>
+          <th>Thu</th>
+          <th>Fri</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- rows appear here -->
+      </tbody>
+    </table>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
